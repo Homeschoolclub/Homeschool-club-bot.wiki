@@ -1,0 +1,1 @@
+To run the bot, download all the files in this repository as a zip, and extract them anywhwere. Then, create a file called 'token.txt' in the same folder you extracted the repository to, and paste your bot token there. Next, create a file called 'filter.txt' in that folder, and put each word you wanted to be filtered on a different line.  Finally, run the main.py file.
